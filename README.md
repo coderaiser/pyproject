@@ -31,23 +31,28 @@ import {
 } from 'pyproject';
 
 getName(text);
+// returns
+'splin';
 
-// 'splin'
 getVersion(text);
-
-// '0.5.4', `undefined` when version is dynamic
+// returns
+'0.5.4';
 getRepository(text);
+// returns
+'https://github.com/coderaiser/splin'; 
 
-// 'https://github.com/coderaiser/splin' (`project.urls.Repository`)
 getTool(text, 'wisdom');
+// returns
+({release: true});
 
-// {release: true} (`tool.wisdom`), `{}` when absent
 getScripts(text);
+// returns
+({test: 'pytest', check: 'lint && test'});
 
-// {test: 'pytest', check: 'lint && test'} (`tool.poe.tasks`)
 getDependencies(text);
-// [{name: 'libcst', requirement: 'libcst>=1.9'},
-//  {name: 'ruff', requirement: 'ruff>=0.6', group: 'dev'}]
+// returns
+[{name: 'libcst', requirement: 'libcst>=1.9'},
+{name: 'ruff', requirement: 'ruff>=0.6', group: 'dev'}];
 ```
 
 ### Write
