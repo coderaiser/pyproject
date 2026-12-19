@@ -16,7 +16,7 @@ Every function takes the **text** of `pyproject.toml`.
 
 Everything is sync. Readers return a value. Writers return the **new text**: it is up to you where to save it.
 
-A text that is not valid TOML throws.
+A text that is not valid TOML throws: `Not valid pyproject.toml (1:9): Expected table closing "]", found end of file`.
 
 ### Read
 

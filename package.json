@@ -1,6 +1,6 @@
 {
   "name": "pyproject",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "author": "coderaiser <mnemonic.enemy@gmail.com> (https://github.com/coderaiser)",
   "description": "Read and change pyproject.toml with minimal diff",
@@ -19,10 +19,11 @@
   },
   "dependencies": {
     "@decimalturn/toml-patch": "^3.3.6",
-    "@putout/plugin-pyproject": "*",
+    "@putout/plugin-pyproject": "^1.0.0",
     "@putout/processor-toml": "*",
     "putout": "^42.28.2",
-    "semver": "^7.8.6"
+    "semver": "^7.8.6",
+    "try-catch": "^4.1.1"
   },
   "devDependencies": {
     "eslint": "^10.17.0",
@@ -30,8 +31,7 @@
     "madrun": "^13.0.4",
     "montag": "^2.0.3",
     "superc8": "^12.7.0",
-    "supertape": "^13.6.2",
-    "try-catch": "^4.1.1"
+    "supertape": "^13.6.2"
   },
   "keywords": [
     "pyproject",
