@@ -1,0 +1,4 @@
+2026.12.19, v1.1.0
+
+feature:
+- 5032678 pyproject: getRequiresPython
