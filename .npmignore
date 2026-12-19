@@ -1,0 +1,8 @@
+*.config.*
+*.spec.js
+*.log
+*.lock
+
+.*
+
+coverage

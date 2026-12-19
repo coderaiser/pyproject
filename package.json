@@ -1,0 +1,47 @@
+{
+  "name": "pyproject",
+  "version": "0.0.0",
+  "type": "module",
+  "author": "coderaiser <mnemonic.enemy@gmail.com> (https://github.com/coderaiser)",
+  "description": "Read and change pyproject.toml with minimal diff",
+  "homepage": "http://github.com/coderaiser/pyproject",
+  "main": "lib/pyproject.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coderaiser/pyproject.git"
+  },
+  "scripts": {
+    "test": "madrun test",
+    "lint": "madrun lint",
+    "fix:lint": "madrun fix:lint",
+    "coverage": "madrun coverage",
+    "report": "madrun report"
+  },
+  "dependencies": {
+    "@decimalturn/toml-patch": "^3.3.6",
+    "@putout/cli-process-file": "*",
+    "@putout/engine-processor": "*",
+    "@putout/plugin-pyproject": "*",
+    "@putout/processor-toml": "*",
+    "semver": "^7.8.6",
+    "try-to-catch": "^4.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "eslint-plugin-putout": "^32.0.1",
+    "madrun": "^13.0.4",
+    "montag": "^2.0.3",
+    "putout": "^42.28.2",
+    "superc8": "^12.7.0",
+    "supertape": "^13.6.2"
+  },
+  "keywords": [
+    "pyproject",
+    "toml",
+    "putout"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

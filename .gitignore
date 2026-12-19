@@ -1,0 +1,8 @@
+*.swp
+*.lock
+*.log
+
+.idea
+
+node_modules
+coverage
