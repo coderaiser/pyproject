@@ -39,20 +39,33 @@ getVersion(text);
 '0.5.4';
 getRepository(text);
 // returns
-'https://github.com/coderaiser/splin'; 
+'https://github.com/coderaiser/splin';
 
 getTool(text, 'wisdom');
+
 // returns
-({release: true});
+({
+    release: true,
+});
 
 getScripts(text);
+
 // returns
-({test: 'pytest', check: 'lint && test'});
+({
+    test: 'pytest',
+    check: 'lint && test',
+});
 
 getDependencies(text);
 // returns
-[{name: 'libcst', requirement: 'libcst>=1.9'},
-{name: 'ruff', requirement: 'ruff>=0.6', group: 'dev'}];
+[{
+    name: 'libcst',
+    requirement: 'libcst>=1.9',
+}, {
+    name: 'ruff',
+    requirement: 'ruff>=0.6',
+    group: 'dev',
+}];
 ```
 
 ### Write
