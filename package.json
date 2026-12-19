@@ -19,21 +19,19 @@
   },
   "dependencies": {
     "@decimalturn/toml-patch": "^3.3.6",
-    "@putout/cli-process-file": "*",
-    "@putout/engine-processor": "*",
     "@putout/plugin-pyproject": "*",
     "@putout/processor-toml": "*",
-    "semver": "^7.8.6",
-    "try-to-catch": "^4.1.0"
+    "putout": "^42.28.2",
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "eslint": "^10.17.0",
     "eslint-plugin-putout": "^32.0.1",
     "madrun": "^13.0.4",
     "montag": "^2.0.3",
-    "putout": "^42.28.2",
     "superc8": "^12.7.0",
-    "supertape": "^13.6.2"
+    "supertape": "^13.6.2",
+    "try-catch": "^4.1.1"
   },
   "keywords": [
     "pyproject",

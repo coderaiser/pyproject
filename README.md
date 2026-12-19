@@ -14,7 +14,7 @@ npm i pyproject
 
 Every function takes the **text** of `pyproject.toml`.
 
-Readers are sync and return a value. Writers are async and return the **new text**: it is up to you where to save it.
+Everything is sync. Readers return a value. Writers return the **new text**: it is up to you where to save it.
 
 A text that is not valid TOML throws.
 
@@ -60,10 +60,10 @@ import {
     removeDependency,
 } from 'pyproject';
 
-await setVersion(text, '1.0.0');
-await setVersion(text, 'minor');
+setVersion(text, '1.0.0');
+setVersion(text, 'minor');
 // major | minor | patch
-await addDependency(text, {
+addDependency(text, {
     name: 'requests',
     version: '2.0',
     exact: false, // `==` instead of `>=`
@@ -71,12 +71,12 @@ await addDependency(text, {
     group: '', // `dependency-groups.<group>`
 });
 
-await updateDependency(text, {
+updateDependency(text, {
     name: 'libcst',
     version: '1.10',
 });
 
-await removeDependency(text, 'libcst');
+removeDependency(text, 'libcst');
 ```
 
 | Function                                            | Who uses it        | Does when nothing to do                    |
