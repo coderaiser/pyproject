@@ -62,6 +62,7 @@ import {
 
 setVersion(text, '1.0.0');
 setVersion(text, 'minor');
+
 // major | minor | patch
 addDependency(text, {
     name: 'requests',
