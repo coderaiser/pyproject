@@ -2,7 +2,7 @@
 
 Read and change `pyproject.toml` with minimal diff: only the changed lines differ, comments and formatting stay.
 
-Built on [Putout](https://github.com/coderaiser/putout): [`@putout/processor-toml`](https://github.com/coderaiser/putout/tree/master/packages/processor-toml) and [`@putout/plugin-pyproject`](https://github.com/coderaiser/putout/tree/master/packages/plugin-pyproject).
+Based on 🐊[**Putout**](https://github.com/coderaiser/putout): [`@putout/processor-toml`](https://github.com/coderaiser/putout/tree/master/packages/processor-toml) and [`@putout/plugin-pyproject`](https://github.com/coderaiser/putout/tree/master/packages/plugin-pyproject).
 
 ## Install
 
