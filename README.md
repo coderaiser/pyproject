@@ -1,4 +1,13 @@
-# Pyproject
+# Pyproject [![License][LicenseIMGURL]][LicenseURL] [![NPM version][NPMIMGURL]][NPMURL] [![Build Status][BuildStatusIMGURL]][BuildStatusURL] [![Coverage Status][CoverageIMGURL]][CoverageURL]
+
+[NPMIMGURL]: https://img.shields.io/npm/v/pyproject.svg?style=flat
+[BuildStatusURL]: https://github.com/coderaiser/pyproject/actions?query=workflow%3A%22Node+CI%22 "Build Status"
+[BuildStatusIMGURL]: https://github.com/coderaiser/pyproject/workflows/Node%20CI/badge.svg
+[LicenseIMGURL]: https://img.shields.io/badge/license-MIT-317BF9.svg?style=flat
+[NPMURL]: https://npmjs.org/package/pyproject "npm"
+[LicenseURL]: https://tldrlegal.com/license/mit-license "MIT License"
+[CoverageURL]: https://coveralls.io/github/coderaiser/pyproject?branch=master
+[CoverageIMGURL]: https://coveralls.io/repos/coderaiser/pyproject/badge.svg?branch=master&service=github
 
 Read and change `pyproject.toml` with minimal diff: only the changed lines differ, comments and formatting stay.
 
@@ -25,11 +34,13 @@ import {
     getName,
     getVersion,
     getRepository,
+    getRequiresPython,
     getTool,
     getScripts,
     getDependencies,
 } from 'pyproject';
 
+<<<<<<< HEAD
 getName(text);
 // returns
 'splin';
@@ -66,9 +77,15 @@ getDependencies(text);
     requirement: 'ruff>=0.6',
     group: 'dev',
 }];
+
+getRequiresPython(text);
+// returns
+'>=3.11';
 ```
 
 ### Write
+
+`setVersion` accepts a version, or `major`, `minor`, `patch`.
 
 ```js
 import {
@@ -81,8 +98,11 @@ import {
 setVersion(text, '1.0.0');
 setVersion(text, 'minor');
 
-// major | minor | patch
 addDependency(text, {
+const withVersion = setVersion(text, '1.0.0');
+const withMinor = setVersion(text, 'minor');
+
+const withRequests = addDependency(text, {
     name: 'requests',
     version: '2.0',
     exact: false, // `==` instead of `>=`
@@ -90,12 +110,12 @@ addDependency(text, {
     group: '', // `dependency-groups.<group>`
 });
 
-updateDependency(text, {
+const updated = updateDependency(text, {
     name: 'libcst',
     version: '1.10',
 });
 
-removeDependency(text, 'libcst');
+const removed = removeDependency(text, 'libcst');
 ```
 
 | Function                                            | Who uses it        | Does when nothing to do                    |
@@ -106,6 +126,7 @@ removeDependency(text, 'libcst');
 | `removeDependency`                                  | nupdate `--remove` | same text when dependency is absent        |
 | `getScripts`                                        | redrun             | `{}`                                       |
 | `getName`, `getVersion`, `getRepository`, `getTool` | wisdom             | `undefined` or `{}`                        |
+| `getRequiresPython`                                 | version-io `-e`    | `undefined`                                |
 
 ## License
 
