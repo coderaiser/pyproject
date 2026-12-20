@@ -1,3 +1,9 @@
+2026.12.20, v1.2.0
+
+feature:
+- 09ad8c2 pyproject: read with @putout/plugin-pyproject get-value, validate with processor
+- 7f0b485 pyproject: getScripts: run option
+
 2026.12.19, v1.1.0
 
 feature:
