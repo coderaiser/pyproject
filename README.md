@@ -40,7 +40,6 @@ import {
     getDependencies,
 } from 'pyproject';
 
-<<<<<<< HEAD
 getName(text);
 // returns
 'splin';
@@ -65,6 +64,17 @@ getScripts(text);
 ({
     test: 'pytest',
     check: 'lint && test',
+});
+
+// task names inside `sequence`, `ref` and arrays go through `run`
+getScripts(text, {
+    run: (name, args) => `redrun ${name}`,
+});
+
+// returns
+({
+    test: 'pytest',
+    check: 'redrun lint && redrun test',
 });
 
 getDependencies(text);
@@ -95,10 +105,6 @@ import {
     removeDependency,
 } from 'pyproject';
 
-setVersion(text, '1.0.0');
-setVersion(text, 'minor');
-
-addDependency(text, {
 const withVersion = setVersion(text, '1.0.0');
 const withMinor = setVersion(text, 'minor');
 
